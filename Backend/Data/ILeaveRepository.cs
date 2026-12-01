@@ -1,5 +1,4 @@
 ﻿using DTOs;
-using HRManagement.API.DTOs;
 using Models;
 
 namespace Data;

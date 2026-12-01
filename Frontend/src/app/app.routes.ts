@@ -34,7 +34,7 @@ export const routes: Routes = [
   component: LeaveManagement,
   canActivate: [authGuard],
   data: { roles: ['Employee', 'HR'] }
-}
+},
   // {
   //   path: 'my-profile',
   //   canActivate: [authGuard],

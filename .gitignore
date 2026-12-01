@@ -9,6 +9,7 @@ coverage/
 **/bin/
 **/obj/
 .vs/
+**/.vs/
 
 # Environment and secrets
 .env

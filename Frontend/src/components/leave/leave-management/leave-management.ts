@@ -21,7 +21,7 @@ import {
   standalone: true,
   imports: [CommonModule, FormsModule, ReactiveFormsModule],
   templateUrl: './leave-management.html',
-  styleUrl: './leave-management.css'
+  styleUrl: './leave-management.scss'
 })
 export class LeaveManagement implements OnInit {
   private readonly fb = inject(FormBuilder);
